@@ -1,0 +1,11 @@
+{
+  "name": "legal-content-writer",
+  "description": "Writes web legal content for various purposes, such as privacy policies, terms of service, disclaimers, and cookie policies. The plugin generates clear, concise, and legally compliant content tailored to the specific needs of websites and online services.",
+  "version": "1.0.0",
+  "author": {"name": "Daud Mabena", "email": "daudmabena@icloud.com"},
+  "commands": ["./commands/legal-content.md"],
+  "skills": ["./skills/legal-content-generator/SKILL.md"],
+  "agents": ["./agents/legal-reviewer.md"],
+  "hooks": "./hooks/hooks.json",
+  "settings": "./settings.json"
+}

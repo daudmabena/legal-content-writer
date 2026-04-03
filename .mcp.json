@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "legal-content-writer": {
+      "command": "node",
+      "args": ["./bin/legal-mcp-server.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}
